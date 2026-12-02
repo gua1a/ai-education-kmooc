@@ -4,7 +4,7 @@
 
 ## 3차 제출 첨부자료
 
-[첨부자료 ZIP 다운로드](https://github.com/gua1a/ai-education-kmooc/raw/refs/heads/main/submission-evidence.zip)
+[독립판독 엑셀 다운로드 (기사 30건)](https://github.com/gua1a/ai-education-kmooc/raw/refs/heads/main/independent-coding.xlsx) · [첨부자료 ZIP 다운로드](https://github.com/gua1a/ai-education-kmooc/raw/refs/heads/main/submission-evidence.zip)
 
 압축을 풀고 `00_첨부자료_목록.md`를 열면 사람 판독 엑셀, 회차별 AI 답 파일 3개, 분석 노트북과 K-MOOC 수집 자료를 찾을 수 있다. 공개본에는 기사 본문 발췌를 대신해 원문을 찾는 정보를 담았다.
 
